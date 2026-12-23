@@ -8,6 +8,15 @@ There are no graphics. Everything is played by ear, with 3D sound and your scree
 
 This is an early version, and more is being added. It is single player for now, and online play is planned.
 
+## Download and install
+
+1. [Download Sacred Sanctum as a zip](https://github.com/RetroSanity/Sacred-Sanctum/releases/latest/download/Sacred-Sanctum.zip), about 81 megabytes. This is always the newest version.
+2. Unzip it somewhere like Documents. Do not put it in Program Files, because the game needs to save files in its own folder.
+3. Open the Sacred Sanctum folder, then open Sacred Sanctum.exe.
+4. If Windows says it protected your PC, choose More info, then Run anyway. This can happen because the game is new and not signed.
+
+If you already have the game, you do not need the zip. Open the game and it will offer you the update.
+
 ## What is in the game so far
 
 - Real-time combat. Lock on, attack, spend blood points on stronger moves, and dodge when you hear the warning.
@@ -67,7 +76,7 @@ These are the main controls while you play. The full list is in Options, inside 
 
 The game looks here for a newer version when it starts, and asks before it downloads anything. Only the parts that changed are downloaded, and your characters and settings are kept. You can turn this off in Options.
 
-The files under Releases are separate parts for the updater. They are not one ready-to-play download.
+Under Releases, the zip is the whole game. The other files are separate parts for the updater.
 
 ## Content warning
 
